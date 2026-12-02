@@ -3,7 +3,7 @@
 AsposeHtml - the Ruby gem for the Aspose.HTML for Cloud API Reference
 
 - API version: 4.0
-- Package version: 26.8.1
+- Package version: 26.12.1
 
 ## Requirements
 - Ruby >= 1.9
@@ -25,22 +25,23 @@ gem build aspose_html_cloud.gemspec
 Then either install the gem locally:
 
 ```shell
-gem install ./aspose_html_cloud-26.8.1.gem
+gem install ./aspose_html_cloud-26.12.1.gem
 ```
-(for development, run `gem install --dev ./aspose_html_cloud-26.8.1.gem` to install the development dependencies)
+(for development, run `gem install --dev ./aspose_html_cloud-26.12.1.gem` to install the development dependencies)
 
 or publish the gem to a gem hosting service, e.g. [RubyGems](https://rubygems.org/).
 
 Finally add this to the Gemfile:
 
-    gem 'aspose_html_cloud', '~> 26.8.1'
+    gem 'aspose_html_cloud', '~> 26.12.1'
 
 ### Release to RubyGems
 
 Maintainers need RubyGems ownership or push permission and configured credentials;
 complete MFA when required. Never commit credentials or pass API keys on the command line.
 
-1. Choose an unpublished version and update the gemspec, this README and the
+1. Choose an unpublished version and update the gemspec, this README, `VERSION` in
+  `lib/aspose_html_cloud/version.rb`, `Gemfile.lock` and the
   `x-aspose-client-version` header in `lib/aspose_html_cloud/api_client.rb`.
 2. Run the test suite with the required Aspose Cloud credentials in the environment.
 3. Build a fresh gem with `gem build aspose_html_cloud.gemspec` and inspect its contents

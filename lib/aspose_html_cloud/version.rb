@@ -27,5 +27,5 @@
 =end
 
 module AsposeHtml
-  VERSION = "1.0.0"
+  VERSION = "26.12.1"
 end
